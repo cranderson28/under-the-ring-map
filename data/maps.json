@@ -59,5 +59,35 @@
         "color": "#795548"
       }
     ]
+  },
+  {
+    "id": "outlands",
+    "name": "The Outlands",
+    "image": "images/outlands.webp",
+    "width": 2252,
+    "height": 1652,
+    "wrap": false,
+    "wards": [
+      {
+        "id": "any",
+        "name": "The Outlands",
+        "color": "#795548"
+      }
+    ]
+  },
+  {
+    "id": "the-planes",
+    "name": "The Planes",
+    "image": "images/the-planes.webp",
+    "width": 2365,
+    "height": 2850,
+    "wrap": false,
+    "wards": [
+      {
+        "id": "any",
+        "name": "The Planes",
+        "color": "#795548"
+      }
+    ]
   }
 ]
