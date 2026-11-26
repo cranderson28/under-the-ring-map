@@ -729,6 +729,15 @@
     }
   ],
   "cinderbark-crossing": [],
-  "outlands": [],
+  "outlands": [
+    {
+      "id": "corst",
+      "name": "Corst",
+      "ward": "any",
+      "x": 1286,
+      "y": 1086,
+      "text": ""
+    }
+  ],
   "the-planes": []
 }
