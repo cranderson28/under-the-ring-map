@@ -74,20 +74,5 @@
         "color": "#c0392b"
       }
     ]
-  },
-  {
-    "id": "the-planes",
-    "name": "The Planes",
-    "image": "images/the-planes.webp",
-    "width": 2365,
-    "height": 2850,
-    "wrap": false,
-    "wards": [
-      {
-        "id": "any",
-        "name": "The Planes",
-        "color": "#795548"
-      }
-    ]
   }
 ]
