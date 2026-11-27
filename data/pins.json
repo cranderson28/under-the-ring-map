@@ -802,6 +802,14 @@
       "x": 886,
       "y": 1142,
       "text": ""
+    },
+    {
+      "id": "sigil-portal",
+      "name": "Sigil Portal",
+      "ward": "any",
+      "x": 1381,
+      "y": 1127,
+      "text": ""
     }
   ],
   "the-planes": []
