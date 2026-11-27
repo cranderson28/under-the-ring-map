@@ -728,7 +728,64 @@
       "text": "The shop is quaint for the Lady's Ward.  The many windows display cloth of many shades and materials.  Inside are bolts upon bolts just waiting to be turned into clothing."
     }
   ],
-  "cinderbark-crossing": [],
+  "cinderbark-crossing": [
+    {
+      "id": "baroness-s-manor",
+      "name": "Baroness's Manor",
+      "ward": "any",
+      "x": 162,
+      "y": 647,
+      "text": ""
+    },
+    {
+      "id": "plain-inn",
+      "name": "Plain Inn",
+      "ward": "any",
+      "x": 561,
+      "y": 982,
+      "text": ""
+    },
+    {
+      "id": "the-tamed-unicorn",
+      "name": "The Tamed Unicorn",
+      "ward": "any",
+      "x": 392,
+      "y": 689,
+      "text": ""
+    },
+    {
+      "id": "dockworker-s-dive",
+      "name": "Dockworker's Dive",
+      "ward": "any",
+      "x": 546,
+      "y": 545,
+      "text": ""
+    },
+    {
+      "id": "guard-barracks",
+      "name": "Guard Barracks",
+      "ward": "any",
+      "x": 408,
+      "y": 1025,
+      "text": ""
+    },
+    {
+      "id": "325-highland-street",
+      "name": "325 Highland Street",
+      "ward": "any",
+      "x": 632,
+      "y": 1140,
+      "text": ""
+    },
+    {
+      "id": "town-hall",
+      "name": "Town Hall",
+      "ward": "any",
+      "x": 340,
+      "y": 841,
+      "text": ""
+    }
+  ],
   "outlands": [
     {
       "id": "new-burns",
