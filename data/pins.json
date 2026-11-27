@@ -794,6 +794,14 @@
       "x": 1286,
       "y": 1086,
       "text": ""
+    },
+    {
+      "id": "cinderbark-crossing",
+      "name": "Cinderbark Crossing",
+      "ward": "any",
+      "x": 886,
+      "y": 1142,
+      "text": ""
     }
   ],
   "the-planes": []
