@@ -387,6 +387,14 @@
       "nolabel": true
     },
     {
+      "id": "moss-and-mineral",
+      "name": "Moss and Mineral",
+      "ward": "market",
+      "x": 6124,
+      "y": 583,
+      "text": "A narrow shop with a mossy stone painted on its sign, its windows crowded with bundled herbs, cut gems and jars of powder. The sign reads: Moss and Mineral, Components for the Planes."
+    },
+    {
       "id": "planar-energy-cooperative",
       "name": "Planar Energy Cooperative",
       "ward": "market",
